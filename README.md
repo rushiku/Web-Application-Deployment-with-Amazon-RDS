@@ -1,6 +1,6 @@
 # Web Application Deployment with Amazon RDS
 
-**Participants:** Rushikesh Kulkarni & Pranav Kulkarni  
+**Participants:** Rushikesh Kulkarni 
 **Owner:** Rushikesh Kulkarni  
 **Last Updated:** November 27, 2026  
 **Deployment Status:** Complete
